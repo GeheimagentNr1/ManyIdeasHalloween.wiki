@@ -1,0 +1,1 @@
+- Add 10 cute and spooky Halloween decoration blocks
