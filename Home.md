@@ -1,7 +1,7 @@
 Welcome to the Many Ideas Halloween wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](TODO).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/manyideas-halloween).
 
 ## Support
 Support                   | Supported Minecraft Versions
