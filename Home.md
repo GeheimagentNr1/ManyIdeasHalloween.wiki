@@ -6,9 +6,9 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/man
 ## Support
 Support                   | Supported Minecraft Versions
 ------------------------- | ----------------------------
-New Development and Fixes | 1.20.1
+New Development and Fixes | 1.20.2
 Bug Fixes                 | 1.19.4
-Critical Bug Fixes        | 1.18.2, 1.20
+Critical Bug Fixes        | 1.18.2, 1.20-1.20.1
 End of Support            | up to 1.18.1, 1.19.2-1.19.3
 
 ## Changelogs
