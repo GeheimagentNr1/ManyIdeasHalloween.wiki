@@ -10,4 +10,7 @@ You can find a text version [here](https://github.com/GeheimagentNr1/Online_Mod_
 
 ## Changelogs
 * [[1.0.0|Changelog 1.0.0]]
+* [[1.0.1|Changelog 1.0.1]]
 * [[2.0.0|Changelog 2.0.0]]
+* [[2.0.1|Changelog 2.0.1]]
+* [[2.0.2|Changelog 2.0.2]]
